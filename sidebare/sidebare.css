@@ -1,0 +1,311 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: black;
+}
+body{background-color:white;
+width: 100vw;
+height: 100vh;
+}
+aside{
+    width: 15%;
+    height: 100vh;
+    background-color: rgb(128, 128, 128,0.3);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    transition: width 0.2s ease;
+
+}
+aside.closed{
+     width: 7%;
+
+}
+ul li {
+    list-style: none;
+}
+.head img{
+    width: 25%;
+    height: auto;
+    margin-top: 20px;
+ margin-left: 15px;
+ border-radius: 30px;
+ transition: width 0.3s ease, margin-top 0.3s ease, margin-left 0.3s ease;
+}
+aside.closed img{
+     width: 55%;
+     height: auto;
+   margin-top: 26px;
+   margin-left: 20px;
+
+ border-radius: 30px;
+}
+#elevvo{
+    position: absolute;
+    left: 80px;
+    top: 25px;
+    font-size: 18px;
+   overflow: visible;
+}
+.close{ position: absolute;
+    left: 190px;
+    top: 45px;
+font-size: 10px;
+border-width: 1px;
+border-style: solid;
+border-radius: 30px;
+border-color: rgb(90, 88, 88);
+transition: background-color 0.3s ease, left 0.3s ease, top 0.3s ease;
+
+}
+
+
+.close i{   color:  rgb(110, 106, 106);}
+aside.closed .close {
+    position: absolute;
+    left: 82px;
+    top: 49px;
+ transition:background-color 0.3s ease;
+}
+aside.closed .close :hover{
+background-color: white;
+   font-size: 15px;
+    border-radius: 30px;
+}
+hr{
+margin-top: 25px;
+margin-bottom: 30px;
+margin-left: auto;
+margin-right: auto;
+width: 80%;
+
+}
+.body li a{
+    text-decoration: none;
+ color: rgb(129, 127, 127);
+ font-size:25px;
+  margin-left: 5px;
+   transition:margin-left 0.3s ease;
+}
+aside.closed .body li a{
+ margin-left: 15px;
+}
+.body i{
+   font-size: 30px ;
+   color: rgb(110, 106, 106);
+}
+.body{display: flex;
+flex-direction: column;
+justify-content: space-between;
+height: 78vh;
+}
+.home{   
+margin-bottom: 15px;
+margin-left:5px ;
+margin-right:5px ;
+border-radius: 20px;
+padding: 5px;
+}
+.home span{
+    text-align: center;
+ color: rgb(129, 127, 127);
+ margin-left: 8px;
+
+}
+.Dashboared{
+margin-bottom: 20px;
+margin-left:5px ;
+margin-right:5px ;
+padding: 5px;
+}
+.Dashboared span{
+    text-align: center;
+ color: rgb(129, 127, 127);
+ margin-left: 8px;
+
+}
+.Notification span{
+   
+ color: rgb(129, 127, 127);
+
+ padding: 5px;
+ 
+  
+
+}
+.Notification{
+    
+   
+margin-bottom: 20px;
+margin-top: 15px;
+
+margin-left:5px ;
+margin-right:5px ;
+padding: 4px;
+
+
+}
+.closed .Notification i{position: relative;
+bottom: 5px;}
+.Profil span{
+    text-align: center;
+ color: rgb(129, 127, 127);
+ margin-left: 8px;
+
+}
+.Profil{
+    margin-top: 20px;
+
+margin-left:5px ;
+margin-right:5px ;
+padding: 5px;
+}
+.logout i{font-size: 25px ;
+   color: rgb(110, 106, 106);}
+.logout{
+margin-top: 5px;
+margin-bottom: 10px;
+margin-left:5px ;
+margin-right:5px ;
+
+}
+.logout li{
+    padding: 5px;
+}
+.logout span{
+    text-align: center;
+ color: rgb(129, 127, 127);
+ margin-left: 8px;
+  white-space: nowrap;
+
+}
+.body li{
+   
+    cursor: pointer;
+    transition:background-color 0.3s ease, 0.1S ease;;
+}
+.body li:hover{
+    background-color: white;
+   
+    border-radius: 30px;
+
+    
+}
+
+
+
+.close:hover{
+    background-color: white;
+   font-size: 15px;
+    border-radius: 30px;
+    
+}
+aside span {
+  opacity: 1;
+  visibility: visible;
+  width: auto;
+  transition: opacity 0.3s ease, width 0.3s ease;
+}
+aside.closed span{
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  overflow: hidden;
+  transition: opacity 0.4s ease, width 0.3s ease;
+  display: inline-block;
+   white-space: nowrap;
+}
+
+aside h1{
+      transition:opacity 0.2s ease;
+}
+aside.closed h1{
+   opacity: 0;
+}
+@media  (max-width:480px){
+aside{
+    width: 30%;
+  display: flex;
+    flex-direction: column;
+    height: 100vh;
+    
+}
+aside.closed{
+     width: 18%;
+   display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.head img{
+    width: 30%;
+    height: auto;
+    margin-left: 10px;
+}
+aside.closed img{
+     width: 53%;
+     height: auto;
+}
+#elevvo{
+    position: absolute;
+    left: 12%;
+    top: 30px;
+    font-size: 55%;
+  
+}
+.close{ position: absolute;
+    left: 28%;
+    top: 40px;
+font-size: 50%;
+border-width: 1px;
+
+}
+aside.closed .close {
+    position: absolute;
+    left: 16%;
+    top: 6%;
+  font-size: 55%;
+}
+aside.closed .body li a{
+ margin-left: 20%;
+
+
+}
+.body i{
+   font-size: 80%;
+}
+aside.closed i{
+   font-size:100% ;
+}
+.body{display: flex;
+flex-direction: column;
+justify-content: space-between;
+height: 100vh;
+}
+.body li a{
+    text-decoration: none;
+ color: rgb(129, 127, 127);
+ font-size:20px;
+  margin-left:4% ;
+   
+}
+
+.body span{
+    font-size:55%;
+}
+.logout{
+
+margin-left:5px ;
+margin-right:5px ;
+
+
+}
+
+}
+@media  (max-width:391px){
+.body span{
+    font-size:45%;
+}
+}
+
+
+
+
