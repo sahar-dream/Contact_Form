@@ -1,0 +1,597 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(248, 228, 202);
+    color: black;
+}
+.body{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 100vh;
+    width: 100vw;
+}
+.contact_form{
+    width: 50%;
+    height: 100vh;
+
+display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-right: 30px;
+}
+.image{
+    width: 40%;
+    height: 40%;
+
+}
+img{
+    width: 100%;
+    height: auto;
+    margin-top: 13%;
+   margin-left: 5%;
+
+}
+.contact_form .text{
+    position: relative;
+   
+    left: 40px;
+height: 15%;
+width: 100%;
+margin-top: 5px;
+
+}
+.contact_form .text h1{
+   
+    font-size: 50px;
+    font-family:  Noto Sans
+;
+}
+.contact_form .form{
+    width: 100%;
+    height: 73%;
+   
+   border-style: solid;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-right-width:0px ;
+    border-bottom-width:0px ;
+    border-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    top: 20px;
+    left: 40px;
+    background-color: rgb(240, 243, 247,0.1);
+}
+.contact_form form{
+
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-left: auto;
+    margin-right: auto;
+   
+    
+}
+.contact_form form input{
+    border: none;
+    border-bottom-width: 2px;
+    border-top-width: 0px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+width: 80%;
+    border-color: black;
+    border-style: solid;
+    outline: none;
+    background: transparent;
+}
+.contact_form form textarea {
+    border: none;
+    border-bottom-width: 2px;
+    border-top-width: 0px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+width: 80%;
+    border-color: black;
+    border-style: solid;
+    outline: none;
+    background: transparent;
+}
+.contact_form .info{
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position:relative;
+    right: 90px;
+}
+.contact_form form label{
+    font-size: 18px;
+    font-family:Noto Sans ;
+}
+ #submit{
+    border-bottom-width: 0px;
+    border-width:1px;
+    border-style: solid;
+     font-size: 20px;
+   background-color: black;
+   color: white;
+width: 80%;
+padding: 7px;
+text-align: center;
+border-radius: 50px;
+    position: relative;
+    left: 5px;
+    transition:background-color 1s ease ,color 1s ease;
+   
+}
+#submit:hover{
+   
+   
+     background-color: white;
+   color:black;
+}
+   
+.contact_form .info li{
+    list-style: none;
+}
+.contact_form .info a{
+    color: black;
+    font-size: 20px;
+}
+.contact_form .info #icon{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+}
+.contact_form .info #icon i{transition: font-size 1s ease,color 1s ease;}
+.contact_form .info #icon i:hover{
+ font-size: 28px;
+ color: rgb(151, 86, 25);
+} 
+
+
+.contact_form .info .text2 h3{
+    font-size: 18px;
+     font-family:  Noto Sans;
+    
+}
+.contact_form .info .text2 p{
+  
+    width: 130px;
+    font-size: 13px;
+     font-family:  Noto Sans;
+}
+.contact_form .info .text1 h3{
+    font-size: 18px;
+     font-family:  Noto Sans;
+    
+}
+.contact_form .info .text1 p{
+  
+    width: 130px;
+    font-size: 13px;
+     font-family:  Noto Sans;
+}
+form span{
+    display: block;
+    color: red;
+    
+}
+
+@media  (min-width: 768px) and (max-width: 1024px) {
+.body{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    height: 100vh;
+   
+}
+.contact_form{
+    width: 100%;
+    height: 70vh;
+  
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    
+
+display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-right: 30px;
+}
+.image{
+    width: 70%;
+    height: 40%;
+
+
+
+}
+img{
+    width: 70%;
+    height: 40%;
+    position: absolute;
+    bottom: 0%;
+    left: 1%;
+    margin-left: 0%;
+    border-radius: 5%;
+   
+}
+.contact_form .text h1{
+   
+    font-size: 50px;
+    font-family:  Noto Sans;
+
+text-align: center;
+margin-bottom: 15%;
+margin-top: 2%;
+
+}
+.contact_form .form{
+    width: 60%;
+    height: 60%;
+  
+   border-style: solid;
+    border-width: 2px;
+    border-right-width:0px;
+    border-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    top: 3%;
+    right: 0%;
+    left: 44%;
+    
+    background-color: rgb(240, 243, 247,0.1);
+   
+    
+}
+.contact_form form label{
+    font-size: 90%;
+   
+}
+ #submit{
+   
+     font-size: 90%;
+
+width: 80%;
+padding: 3%;
+
+   
+}
+.contact_form .info a{
+    
+    font-size: 100%;
+}
+.contact_form .info .text2 h3{
+    font-size: 90%;
+     
+}
+.contact_form .info .text2 p{
+  
+    font-size: 70%;
+    
+}
+.contact_form .info .text1 h3{
+    font-size: 90%;
+    
+    
+}
+.contact_form .info .text1 p{
+  
+   
+    font-size: 70%;
+   
+}
+.contact_form form{
+
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-left: 10%;
+    margin-right: auto;
+   
+    
+}
+.contact_form .info{
+  
+   
+    position:relative;
+    right: 15%;
+   
+}
+form span{
+    width: 100%;
+    
+   
+   font-size: 60%;
+}
+}
+@media  (min-width: 320px) and (max-width:640px) {
+.body{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-around;
+    height: 100vh;
+   
+}
+.image{
+    width: 100%;
+   
+
+    position: absolute;
+    top: 0px;
+
+}
+.contact_form{
+    width: 80vw;
+    height: 70vh;
+  
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    
+display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-right: 30px;
+     border-style: solid;
+    border-width: 2px;
+   border-radius: 30px;
+    border-color: black;
+     background-color: rgb(240, 243, 247,0.1);
+      position: relative;
+    right: auto;
+    left: 4%;
+   
+   margin-bottom: 15%;
+}
+.contact_form .text h1{
+   
+    font-size: 30px;
+    font-family:  Noto Sans;
+
+text-align: center;
+margin-bottom: 15%;
+margin-top: 10%;
+margin-right: 20%;
+
+}
+.contact_form .form{
+    height: 100%;
+    width: 100%;
+  
+  border-width: 0px;
+    
+  background-color:  rgb(240, 243, 247,0);
+
+position: relative;
+
+top: 0px;
+left: auto;
+right: auto;
+
+    
+}
+img{
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+   
+    margin-left: 0%;
+    margin-top: 0px;
+    
+     
+   
+}
+.contact_form .info{
+  
+   
+    width: 0;
+  height: 0;
+    display: none;
+  
+}
+.contact_form form label{
+    font-size: 90%;
+    position: absolute;
+    left: 8%;
+    
+   
+}
+
+ #submit{
+   
+     font-size: 90%;
+
+width: 90%;
+padding: 3%;
+position: absolute;
+   left: 8%;
+   right: 5%;
+   bottom: 2%;
+
+ 
+   
+   
+   
+}
+.contact_form form textarea {width: 90%;
+    position: absolute;
+    left: 8%;
+   
+}
+.contact_form form input{width: 90%; 
+position: absolute;
+   left: 8%;
+   }
+   .contact_form .info {
+  
+   width: 100vw;
+  
+   display: inline;
+   position: absolute;
+   bottom: 5%;
+   left: 0%;
+   display: flex;
+  flex-direction: row;   
+  background-color: aqua;
+flex-wrap: wrap;
+
+
+}
+form div .span{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between
+}
+form span{
+    width: 100%;
+    display: block;
+    color: red;
+   
+   font-size: 70%;
+   margin-top: 10%;
+  position: absolute;
+  left: 10%;
+  
+}form .textarea {
+    margin-top: 15%;
+    
+}
+.contact_form .info .text1 h3{
+    font-size: 80%;
+      
+}
+.contact_form .info .text1{position: absolute;
+      left: 0%;}
+      .contact_form .info .text2{position: absolute;
+      left: 45%;}
+
+   .contact_form .info .text2 h3{
+    font-size: 80%;
+   
+  
+}
+.contact_form .info .text2 p{
+   
+    font-size: 55%;
+    
+}
+
+.contact_form .info .text1 p{
+  
+    
+    font-size: 55%;
+   
+}
+.contact_form .info a{
+    
+    font-size: 100%;
+}
+.contact_form .info  #icon{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+   
+    position: relative;
+    top: 90%;
+    bottom: 0%;
+   
+    margin-top: 27%;
+    margin-right: 23%;
+}
+@media (min-width:404px ){
+    .contact_form{
+    width: 80vw;
+    height: 70vh;
+  
+    position: absolute;
+    right: 0px;
+    top: 0px;
+   
+    
+display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-right: 30px;
+     border-style: solid;
+    border-width: 2px;
+   border-radius: 30px;
+    border-color: black;
+     background-color: rgb(240, 243, 247,0.1);
+      position: absolute;
+    right: auto;
+    
+   
+   margin-bottom: 15%;
+ 
+}
+   form span{
+    width: 100%;
+    display: block;
+    color: red;
+   
+   font-size: 70%;
+   margin-top: 6%;
+  position: absolute;
+  left: 10%;
+  
+
+}form .textarea {
+    margin-top: 11%;
+    
+} 
+
+}
+@media (min-width:496px ){
+   form span{
+    width: 100%;
+    display: block;
+    color: red;
+   
+   font-size: 70%;
+   margin-top: 5%;
+  position: absolute;
+  left: 10%;
+  
+}form .textarea {
+    margin-top:9%;
+    
+} 
+}
+@media (min-width:565px ){
+    #submit{
+   
+     font-size: 90%;
+
+width: 90%;
+padding: 3%;
+position: absolute;
+   left: 8%;
+   right: 5%;
+   bottom: 1%;
+
+ 
+   
+   
+   
+}
+}
+
+
+}
